@@ -1,8 +1,8 @@
 # 🍅 Pomodoro Website
 
-Aplikasi web Pomodoro pertama yang saya kembangkan secara mandiri. Website ini dirancang khusus untuk mengatur dan melacak waktu belajar serta waktu istirahat secara efektif, sehingga dapat menjaga fokus, mencegah kelelahan mental (*burnout*), dan mengatasi kebiasaan menunda pekerjaan (*procrastination*).
+The first Pomodoro web application that I developed independently. This website is specifically designed to manage and track study sessions and break times effectively, helping to maintain focus, prevent mental burnout, and overcome procrastination.
 
-## ✨ Fitur & Manfaat
-- Meningkatkan konsentrasi penuh dengan sistem interval waktu.
-- Mencegah kelelahan otak melalui manajemen istirahat yang teratur.
-- Membantu mengukur durasi belajar secara akurat.
+## ✨ Features & Benefits
+- Enhances deep concentration with a structured time-interval system.
+- Prevents mental fatigue through regular break management.
+- Helps track and measure study duration accurately.
