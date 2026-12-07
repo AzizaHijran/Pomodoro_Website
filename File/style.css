@@ -13,13 +13,32 @@ min-height : 100vh;
 }
 
 body {
-  display: flex;
   font-family: 'Pixelify Sans', sans-serif;
   color: white;
-  position: centers;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
 }
 
-h1{font-size: 64px;}
+.tulisanTengah {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+}
+
+
+.tulisanTengah > :nth-child(1) {
+  font-size: 64px;
+  margin-bottom:50px;
+}
+
+.tulisanTengah > :nth-child(2) {
+  font-size: 20px;
+  margin-bottom: 200px;
+}
+
+
+
+.tulisanTengah > :nth-child(3) {
+  position: relative;
+  top: -80px; 
+}
